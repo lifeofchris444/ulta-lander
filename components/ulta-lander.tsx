@@ -75,7 +75,7 @@ const FAQS = [
 const AVATARS = [
   { src: "/avatars/avatar-1.png", alt: "Shopper with blonde hair in a grey sweater" },
   { src: "/avatars/avatar-2.png", alt: "Shopper with auburn hair in an olive shirt" },
-  { src: "/avatars/avatar-3.png", alt: "Shopper with dark hair in a white t-shirt" },
+  { src: "/avatars/avatar-3-v2.png", alt: "Shopper with dark curly hair in a light blue t-shirt" },
 ]
 
 function Icon({ d, className = "w-6 h-6", color = ORANGE }: { d: string; className?: string; color?: string }) {
