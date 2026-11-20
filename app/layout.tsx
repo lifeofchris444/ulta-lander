@@ -9,11 +9,11 @@ const inter = Inter({
   variable: "--font-inter",
 })
 
-const SITE_URL = "https://www.ultabeautydiscounts.com"
-const SITE_NAME = "Ulta Beauty Discounts"
-const TITLE = "The Ulta Beauty Discounts They Don't Advertise"
+const SITE_URL = "https://www.ultadiscounts.com"
+const SITE_NAME = "Ulta Discounts"
+const TITLE = "The Ulta Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden discount codes on makeup, skincare, haircare, and fragrance. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how shoppers are unlocking hidden Ulta Beauty discounts this Black Friday and Christmas — on makeup, skincare, fragrance gift sets, and stocking stuffers. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -21,15 +21,18 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   applicationName: SITE_NAME,
   keywords: [
-    "Ulta Beauty discount code",
+    "Ulta discount code",
+    "Ulta coupon",
     "Ulta promo code",
-    "Ulta Beauty discounts",
-    "Ulta Beauty deals",
-    "Ulta Beauty rewards program",
-    "makeup deals",
-    "skincare deals",
-    "haircare and styling tool deals",
-    "fragrance deals",
+    "Ulta Black Friday",
+    "Ulta Black Friday deals",
+    "Ulta Beauty makeup",
+    "Ulta skincare",
+    "Ulta haircare",
+    "Ulta fragrance gift sets",
+    "Ulta holiday gift sets",
+    "Ulta Christmas gifts",
+    "Ulta stocking stuffers",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -49,6 +52,14 @@ export const metadata: Metadata = {
     },
   },
   generator: "v0.app",
+  icons: {
+    icon: [
+      { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
+      { url: "/icon-dark-32x32.png", media: "(prefers-color-scheme: dark)" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: "/apple-icon.png",
+  },
   openGraph: {
     type: "website",
     url: SITE_URL,
@@ -59,9 +70,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/og-image.png",
-        width: 1024,
-        height: 1024,
-        alt: "An eyeshadow palette, lipstick, foundation, a serum dropper bottle, a moisturizer jar, a hair straightener, shampoo, and a perfume bottle floating on an orange background",
+        width: 1376,
+        height: 768,
+        alt: "Christmas flat-lay of an eyeshadow palette, lipsticks, a serum bottle, perfume, makeup brushes, a hair dryer, and a wrapped gift box on a warm orange background",
       },
     ],
   },
@@ -77,7 +88,7 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  themeColor: "#FF6F3C",
+  themeColor: "#E8601C",
   colorScheme: "light",
   width: "device-width",
   initialScale: 1,
@@ -92,7 +103,7 @@ export default function RootLayout({
     <html lang="en" className="bg-white">
       <body className={`${inter.variable} font-sans antialiased`}>
         {children}
-        <Analytics />
+        {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
     </html>
   )
