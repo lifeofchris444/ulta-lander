@@ -13,7 +13,7 @@ const SITE_URL = "https://www.ultadiscounts.com"
 const SITE_NAME = "Ulta Discounts"
 const TITLE = "The Ulta Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden Ulta Beauty discounts this Black Friday and Christmas — on makeup, skincare, fragrance gift sets, and stocking stuffers. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how shoppers are unlocking hidden Ulta Beauty discounts this Cyber Monday and Christmas — on makeup, skincare, fragrance gift sets, and stocking stuffers. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -24,8 +24,8 @@ export const metadata: Metadata = {
     "Ulta discount code",
     "Ulta coupon",
     "Ulta promo code",
-    "Ulta Black Friday",
-    "Ulta Black Friday deals",
+    "Ulta Cyber Monday",
+    "Ulta Cyber Monday deals",
     "Ulta Beauty makeup",
     "Ulta skincare",
     "Ulta haircare",
