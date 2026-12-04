@@ -44,14 +44,14 @@ const STEPS = [
   },
   {
     t: "Receive your discount",
-    d: "Delivered straight to your inbox — just in time for Cyber Monday.",
+    d: "Delivered straight to your inbox — just in time for Christmas.",
     icon: "M8 21h8 M12 17v4 M7 4h10v5a5 5 0 01-10 0V4z M7 6H4v1a4 4 0 004 4 M17 6h3v1a4 4 0 01-4 4",
   },
 ]
 
 const CATEGORIES = [
   {
-    t: "Cyber Monday Makeup",
+    t: "Makeup",
     d: "Eyeshadow palettes, lipsticks, foundations, and mascaras — stock up on the shades you've been eyeing all year.",
     icon: LIPSTICK_ICON,
   },
@@ -61,12 +61,12 @@ const CATEGORIES = [
     icon: SERUM_ICON,
   },
   {
-    t: "Fragrance & Holiday Gift Sets",
+    t: "Fragrance & Gift Sets",
     d: "Perfume and cologne sets plus curated beauty bundles that make easy, polished gifts for everyone on your list.",
     icon: PERFUME_ICON,
   },
   {
-    t: "Christmas Stocking Stuffers & Minis",
+    t: "Stocking Stuffers & Minis",
     d: "Travel-size favorites, lip glosses, nail polish, and sheet masks that fit perfectly in every stocking.",
     icon: STOCKING_ICON,
   },
@@ -83,7 +83,7 @@ const FAQS = [
   },
   {
     q: "How long do they take?",
-    a: "Typically 10-20 minutes per deal. Most users complete all required deals within a few hours spread across a day or two — plenty of time before Cyber Monday.",
+    a: "Typically 10-20 minutes per deal. Most users complete all required deals within a few hours spread across a day or two — plenty of time before Christmas.",
   },
 ]
 
@@ -279,7 +279,7 @@ export default function UltaRewardLander() {
           </h1>
           <p className="mt-6 text-lg md:text-xl max-w-xl mx-auto leading-relaxed text-pretty text-white">
             {
-              "Discover how shoppers are unlocking hidden Ulta Beauty discounts this Cyber Monday and Christmas — on makeup, skincare, fragrance gift sets, and stocking stuffers."
+              "Discover how shoppers are unlocking hidden Ulta Beauty discounts this holiday season — on makeup, skincare, fragrance gift sets, and stocking stuffers."
             }
           </p>
           <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
@@ -345,10 +345,10 @@ export default function UltaRewardLander() {
       <section style={{ backgroundColor: SECTION_TINT }}>
         <div className="mx-auto max-w-6xl px-6 py-16 md:py-20 text-center">
           <div className="text-sm font-semibold tracking-widest uppercase" style={{ color: EVERGREEN }}>
-            Cyber Monday &amp; Christmas Style
+            Christmas Gift Style
           </div>
           <h2 className="mt-3 font-black tracking-tight text-3xl md:text-5xl text-balance">
-            What You Can Do With Your Discount This Cyber Monday
+            What You Can Do With Your Discount This Holiday Season
           </h2>
 
           <div className="mt-12 grid sm:grid-cols-2 gap-5 text-left">
@@ -444,7 +444,7 @@ export default function UltaRewardLander() {
         <div className="relative mx-auto max-w-4xl px-6 py-20 md:py-28 text-center text-white">
           <StatusBadge />
           <h2 className="mt-6 font-black tracking-tight text-4xl md:text-6xl leading-[1.05] text-balance">
-            Ready to Start Saving This Cyber Monday?
+            Ready to Start Saving This Christmas?
           </h2>
           <p className="mt-4 text-lg max-w-xl mx-auto leading-relaxed text-pretty text-white">
             {
