@@ -1,5 +1,9 @@
-import UltaRewardLander from "@/components/ulta-lander"
+import UltaLander from "@/components/target-lander"
 
-export default function Page() {
-  return <UltaRewardLander />
+export default function Home() {
+  return (
+    <main>
+      <UltaLander />
+    </main>
+  )
 }

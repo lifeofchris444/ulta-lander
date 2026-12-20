@@ -10,10 +10,10 @@ const inter = Inter({
 })
 
 const SITE_URL = "https://www.ultadiscounts.com"
-const SITE_NAME = "Ulta Discounts"
-const TITLE = "The Ulta Discounts They Don't Advertise"
+const SITE_NAME = "Ulta $500 Gift Card"
+const TITLE = "Ulta Gift Card"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden Ulta Beauty discounts this holiday season — on makeup, skincare, fragrance gift sets, and stocking stuffers. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Follow the steps below to receive your $500 gift card. Complete each step to qualify. Verification is required before your $500 gift card is issued."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -21,18 +21,19 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   applicationName: SITE_NAME,
   keywords: [
-    "Ulta discount code",
-    "Ulta coupon",
+    "Ulta $500 gift card",
+    "Ulta gift card",
     "Ulta promo code",
-    "Ulta Christmas deals",
+    "Ulta deals",
+    "Ulta $500 gift card program",
     "Ulta holiday savings",
-    "Ulta Beauty makeup",
-    "Ulta skincare",
-    "Ulta haircare",
-    "Ulta fragrance gift sets",
-    "Ulta gift sets",
-    "Ulta Christmas gifts",
-    "Ulta stocking stuffers",
+    "skincare",
+    "makeup",
+    "fragrance",
+    "hair care",
+    "beauty",
+    "cosmetics",
+    "holiday shopping deals",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -52,14 +53,6 @@ export const metadata: Metadata = {
     },
   },
   generator: "v0.app",
-  icons: {
-    icon: [
-      { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
-      { url: "/icon-dark-32x32.png", media: "(prefers-color-scheme: dark)" },
-      { url: "/icon.svg", type: "image/svg+xml" },
-    ],
-    apple: "/apple-icon.png",
-  },
   openGraph: {
     type: "website",
     url: SITE_URL,
@@ -69,10 +62,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "/og-image.png",
-        width: 1376,
-        height: 768,
-        alt: "Christmas flat-lay of an eyeshadow palette, lipsticks, a serum bottle, perfume, makeup brushes, a hair dryer, and a wrapped gift box on a warm orange background",
+        url: "/images/ulta-gift-card.png",
+        width: 1168,
+        height: 880,
+        alt: "Ulta Beauty $500 gift card with an orange ribbon and bow",
       },
     ],
   },
@@ -80,7 +73,11 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: ["/og-image.png"],
+    images: ["/images/ulta-gift-card.png"],
+  },
+  icons: {
+    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
+    apple: "/icon.svg",
   },
   other: {
     "apple-mobile-web-app-title": SITE_NAME,
@@ -88,10 +85,11 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  themeColor: "#E8601C",
+  themeColor: "#FFFFFF",
   colorScheme: "light",
   width: "device-width",
   initialScale: 1,
+  userScalable: true,
 }
 
 export default function RootLayout({
@@ -100,8 +98,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className="bg-white">
-      <body className={`${inter.variable} font-sans antialiased`}>
+    <html lang="en" className={inter.variable} style={{ backgroundColor: "#FFFFFF", colorScheme: "light" }}>
+      <body className="font-sans antialiased" style={{ backgroundColor: "#FFFFFF", color: "#111213" }}>
         {children}
         {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
