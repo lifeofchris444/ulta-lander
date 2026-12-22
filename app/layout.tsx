@@ -10,31 +10,17 @@ const inter = Inter({
 })
 
 const SITE_URL = "https://www.ultadiscounts.com"
-const SITE_NAME = "Ulta $500 Gift Card"
-const TITLE = "Ulta Gift Card"
+const SITE_NAME = "Ulta Discounts"
+const TITLE = "Ulta Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Follow the steps below to receive your $500 gift card. Complete each step to qualify. Verification is required before your $500 gift card is issued."
+  "Discover how shoppers are unlocking hidden discounts on skincare, makeup, fragrance, hair care and more."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: TITLE,
   description: DESCRIPTION,
   applicationName: SITE_NAME,
-  keywords: [
-    "Ulta $500 gift card",
-    "Ulta gift card",
-    "Ulta promo code",
-    "Ulta deals",
-    "Ulta $500 gift card program",
-    "Ulta holiday savings",
-    "skincare",
-    "makeup",
-    "fragrance",
-    "hair care",
-    "beauty",
-    "cosmetics",
-    "holiday shopping deals",
-  ],
+  keywords: ["Ulta discounts", "Ulta deals", "Ulta discount program", "Ulta savings", "skincare", "makeup", "fragrance", "hair care", "beauty", "cosmetics", "shopping deals"],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
   publisher: SITE_NAME,
@@ -60,20 +46,11 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: SITE_NAME,
     locale: "en_US",
-    images: [
-      {
-        url: "/images/ulta-gift-card.png",
-        width: 1168,
-        height: 880,
-        alt: "Ulta Beauty $500 gift card with an orange ribbon and bow",
-      },
-    ],
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: TITLE,
     description: DESCRIPTION,
-    images: ["/images/ulta-gift-card.png"],
   },
   icons: {
     icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
